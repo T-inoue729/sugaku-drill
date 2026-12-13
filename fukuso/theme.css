@@ -4,3 +4,6 @@
 .sq{white-space:nowrap}.ov{border-top:1.5px solid currentColor;padding:0 1px}.vc{position:relative;font-style:italic}.vc::before{content:"→";position:absolute;left:-.05em;top:-.75em;font-size:.7em;font-style:normal}
 sup,sub{line-height:0;font-size:.72em}b{font-weight:700}
 .cj{border-top:1.5px solid currentColor}
+/* 共通設定の「太字に色付き下線」を数学では使わない（公式名が枠のように見えるため） */
+.qtext b,.ex b,.ex u{color:inherit;border-bottom:0;padding-bottom:0;font-weight:800}
+.qtext .katex,.opt .katex,.fb .katex{border:0;background:none;padding:0}
